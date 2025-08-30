@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Special+Gothic+Expanded+One&display=swap');
+
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*elementos del header, TODO DEL INDEX*/
+.logo img {
+    width: 215px;
+}
+
+.direcciones {
+    text-align: center;
+    font-size: 20px;
+    font-family: 'Nunito';
+}
+
+.direcciones a{
+    padding: 0px 20px;
+    color:black;
+}
+
+.iconos {
+    font-size: 25px;
+    text-align: right;
+    gap: 20px;
+    display:flex;
+}
+
+.header {
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 15px 15px;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+.banner img {
+    width: 100%;
+}
+
+.beneficios {
+    background-color: #e3e3e3;
+    padding: 50px 0;
+}
+
+.grid-beneficios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 100px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.grid-beneficios .item {
+    max-width: 220px;
+}
+
+.grid-beneficios img {
+    width: 60px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.grid-beneficios p {
+    margin: 5px 0;
+    font-size: 1rem;
+    color: #000;
+        display: block;
+    margin: 5px 0;
+    font-size: 1rem;
+    color: #000;
+}
+
+.grid-beneficios .item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.grid-beneficios .item p {
+    margin: 5px 0;
+}
+
+.contact-info {
+  margin-top: 10px; /* Espacio adicional para separar */
+}
+
+.contact-info p {
+    margin: 5px 0;
+}
+
+
+.contenedores { /*CONTENEDOR GRIS PARA TODO*/
+    background-color: #e2e2e2;
+    display: flex;
+    flex-direction: row;
+    padding: 50px 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedores img {
+    align-items:center;
+}
+
+.cuotas,.envio,.cliente { 
+    display: flex;
+    flex-direction: column;
+    padding: 50px 190px;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Nunito';
+}
+
+.cuotas img,.cliente img {
+        width: 70px;
+}
+
+.envio img {
+    width: 96px;
+}
+
+.cuotas img {
+    padding: 13px 0px;
+}
+
+.cliente img {
+    padding: 32px 0 16px;
+}
+
+.texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+} 
+
+.precios {
+    text-decoration: line-through;
+}
+
+.oferta {
+    background-color: #930007;
+    color:#ffffff;
+}
+
+div {
+    display:flex;
+}
+/*ZONA DE INFORMACION PARA TODO*/
+.informacion {
+    background-color: rgb(0, 0, 0);
+    font-family: 'Nunito';
+    color:#ffffff;
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 100px 100px;
+    align-items: center;
+}
+
+.ig img {
+    width: 30px;
+}
+
+.ig a {
+    color:#ffffff;
+}
+
+/*NEW IN Y TODO LOS DEMAS PRODUCTOS EN LOS HTML RESTANTES*/
+
+main p, h2 {
+    font-size: 18px;     /* Tamaño de fuente */
+    font-family: 'Nunito'; /*fuente */
+    text-align: center; /* alineacion de fuente */
+}
+
+h2 {
+    padding: 25px 0 0;
+    font-weight: 500;
+}
+
+h3 {
+    font-weight: 500;
+    font-size: 18px; 
+    font-family: 'Nunito'; 
+    text-align: center; 
+}
+.productos {
+    display: grid; /*grilla*/
+    grid-template-columns: repeat(3, 1fr); /* propiedades de la grilla */
+    gap: 40px; /* separacion de img */
+    padding: 50px;/* hace que todo esté en columna */
+}
+
+.producto {
+    display: flex;
+  flex-direction: column; /* hace que todo esté en columna */
+    align-items: center;
+    text-align: center;
+}
+
+.producto img {
+    width: 100%;
+    object-fit: cover; /*cubre todo el espacio aunque tenga que recortar parte de la img*/
+}
+
+.producto p {
+    margin: 5px 5px;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background-color: black;
+    border: 1px solid black;
+    font-family: "nunito";
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Archivo Black';
+    color:#930007;
+    padding: 50px 0 0;
+    font-size: 40px;
+}
+
+.boton {
+    text-align: center;   /* centra el contenido dentro del div */
+    margin: 40px 0;       /* espacio arriba y abajo */
+}
+
+.btn-ir-arriba {
+    background-color: #000;
+    border: 1px solid #000;
+    color: #fff;
+    padding: 10px 30px;   /* tamaño cómodo del botón */
+    display: inline-block; /* necesario para que se centre */
+}
+
+.btn-ir-arriba:hover,
+.btn-ir-arriba:focus {
+    background-color: #111;
+    border-color: #111;
+}
+
+.boton {
+    display: flex;
+    justify-content: center; /* centra horizontal */
+    margin: 40px 0;
+}
